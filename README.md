@@ -1,3 +1,11 @@
+# ⚠️ MOVED TO `brewkits/flutter_debounce_throttle`
+
+> **📦 This repository has been superseded by [`brewkits/flutter_debounce_throttle`](https://github.com/brewkits/flutter_debounce_throttle) ([pub.dev](https://pub.dev/packages/flutter_debounce_throttle)).**
+>
+> Migrate to `flutter_debounce_throttle` (or pure-Dart `dart_debounce_throttle`) for explicit `Executed`/`Dropped` result types (no silent drops), Token Bucket rate limiting, `flutter_hooks` & `riverpod` integrations, Redis server store, and 570+ verified tests.
+
+---
+
 # Flutter Event Limiter 🛡️
 
 [![pub package](https://img.shields.io/pub/v/flutter_event_limiter.svg)](https://pub.dev/packages/flutter_event_limiter)
